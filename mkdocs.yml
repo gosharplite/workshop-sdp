@@ -1,0 +1,16 @@
+site_name: 'Workshop'
+
+plugins:
+  - techdocs-core
+
+nav:
+  - 原則: index.md
+  - 定律: gall.md
+  - 認知: youtube.md
+  - 比較: spring-k8s.md
+  - 工具: tools.md
+  - Clock: clock.md
+  - API: k8s-api.md
+  - 分離 CI 和 CD: cicd.md
+  - Admin: admin.md
+  - Alpha env: alpha-env.md
