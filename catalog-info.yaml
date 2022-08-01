@@ -10,5 +10,7 @@ metadata:
     'sdp.today/qt': visible
     'sdp.today/hs': visible
     'sdp.today/ly': visible
+  tags:
+    - core
 spec:
   owner: user:tony
