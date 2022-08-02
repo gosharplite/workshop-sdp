@@ -13,4 +13,4 @@ metadata:
   tags:
     - core
 spec:
-  owner: user:tony
+  owner: sre
