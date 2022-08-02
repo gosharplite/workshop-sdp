@@ -3,7 +3,7 @@ kind: System
 metadata:
   name: workshop
   namespace: default
-  description: 雲原生教育訓練
+  description: 教育訓練
   annotations:
     'backstage.io/techdocs-ref': dir:.
     'sdp.today/io': visible
