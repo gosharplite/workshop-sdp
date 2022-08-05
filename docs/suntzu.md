@@ -1,4 +1,4 @@
-# 孫子兵法 (Sun Tzu's Art of War)
+# 孫子兵法
 
 始計第一
 
