@@ -21,4 +21,4 @@
 
 16. [K8s 紀錄片](https://www.youtube.com/watch?v=BE77h7dmoQU) - part 1~2
 
-[![](./media/youtube/suntzu.png)](https://hackmd.io/MGCyz-S9TKW7MJqX41F33Q)
+[![](./media/youtube/suntzu.png)](https://prod.sdp.today/docs/default/System/workshop/sun-tsu/)
