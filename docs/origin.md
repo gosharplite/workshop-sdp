@@ -18,6 +18,9 @@
 心是源頭，邏輯思維不是
 
 ## 廢心用形
+
+(這裡的「心」是指邏輯思維，跟前一段的用法不同)
+
 邏輯思維循環不停，要覺察當下的感受
 
 > Mindfulness is awareness that arises through paying attention,  
