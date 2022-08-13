@@ -208,7 +208,9 @@ roleRef:
         echo "Second Stage"     
   ```
 
-  * final
+  * final  
+    這個範例有幾個地方不會被技術和運維團隊在真實情境中採用
+
     ```
     variables:
       DOCKER_DRIVER: overlay2
