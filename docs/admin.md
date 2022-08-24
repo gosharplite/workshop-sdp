@@ -209,7 +209,8 @@ roleRef:
   ```
 
   * final  
-    這個範例有幾個地方不會被技術和運維團隊在真實情境中採用
+    * 這個範例有幾個地方不會被技術和運維團隊在真實情境中採用
+    * MAC 指定產出舊的 RSA 要加參數 -m PEM，`ssh-keygen -m PEM -t rsa -b 4096`。或者別再用 rsa。
 
     ```
     variables:
@@ -243,7 +244,7 @@ roleRef:
         mv yq_linux_386 /usr/local/bin/yq
         yq --version
         mkdir -p ~/.ssh/
-        cp "$LAB_USER" ~/.ssh/id_rsa
+        cp $LAB_USER ~/.ssh/id_rsa
         chmod 400 ~/.ssh/id_rsa
         ssh-keyscan -t rsa gitlab.com >> ~/.ssh/known_hosts
         git config --global user.email "jane@example.com"
