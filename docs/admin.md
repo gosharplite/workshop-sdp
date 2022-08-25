@@ -324,6 +324,7 @@ apiVersion: cert-manager.io/v1
 kind: Issuer
 metadata:
   name: letsencrypt
+  namespace: alpha
 spec:
   acme:
     email: jane.doe@example.io
@@ -342,6 +343,7 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: sdp
+  namespace: alpha
   annotations:
     kubernetes.io/ingress.allow-http: "false"
     cert-manager.io/issuer: letsencrypt
