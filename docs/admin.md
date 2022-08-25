@@ -317,3 +317,43 @@ roleRef:
           git remote rm origin && git remote add origin $INTEGRATION_REPO
           git push origin main
     ```
+
+### Cert-manager and Ingress
+```
+apiVersion: cert-manager.io/v1
+kind: Issuer
+metadata:
+  name: letsencrypt
+spec:
+  acme:
+    email: jane.doe@example.io
+    server: https://acme-v02.api.letsencrypt.org/directory
+    privateKeySecretRef:
+      # Secret resource that will be used to store the account's private key.
+      name: issuer-account-key
+    solvers:
+    - http01:
+        ingress:
+          name: sdp
+```
+
+```
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: sdp
+  annotations:
+    kubernetes.io/ingress.allow-http: "false"
+    cert-manager.io/issuer: letsencrypt
+    acme.cert-manager.io/http01-edit-in-place: "true"
+spec:
+  tls:
+  - hosts:
+    - alpha.sdp.today
+    secretName: tls-cert
+  defaultBackend:
+    service:
+      name: sdp
+      port:
+        name: http
+```
