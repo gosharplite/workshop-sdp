@@ -318,7 +318,7 @@ roleRef:
           git push origin main
     ```
 
-### Cert-manager and Ingress
+### Ingress
 ```
 apiVersion: cert-manager.io/v1
 kind: Issuer
