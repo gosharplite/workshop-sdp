@@ -1,11 +1,11 @@
 # Meta
 
 * [Change computing forever](https://oxide.computer/principles) - [Bryan Cantrill](https://en.wikipedia.org/wiki/Bryan_Cantrill)  
-  Computing is our shared passion; our calling is to advance the state of the art,
+  Computing is our shared passion; our calling is to advance the state of the art,  
   bringing those advances to the broadest possible audience.
 
-- Principles
-  - Integrity, honesty, decency
+  - Principles
+    - Integrity, honesty, decency
 
 * [Mystery of Scaling](https://hackmd.io/IVWffHI_TR61SlIlyJ-9xg) - [Ben Horowitz](https://en.wikipedia.org/wiki/Ben_Horowitz)
   * Challenge
