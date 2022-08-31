@@ -17,7 +17,7 @@
 
 13. [架構的感覺](https://www.youtube.com/watch?v=PSJiWCv8YEI) (6:32)
 14. [組織變動](https://www.youtube.com/watch?v=qCi6xuv3rYE) (19:08)
-15. [增加勝率](https://www.youtube.com/watch?v=v0joQ7uMEZM) (23:30)
+15. [增加勝率](https://www.youtube.com/watch?v=v0joQ7uMEZM) (23:30)  
     * [DORA](https://www.devops-research.com/research.html) <br>---
 
 16. [K8s 紀錄片](https://www.youtube.com/watch?v=BE77h7dmoQU) - part 1~2
