@@ -19,13 +19,13 @@
 
 ## URL
 * gateway
-  * www.alpha.com
-  * admin.alpha.com
-  * m.alpha.com
-  * h5.alpha.com
-  * pc.alpha.com
-  * app.alpha.com
+  * www.a.com
+  * admin.a.com
+  * m.a.com
+  * h5.a.com
+  * pc.a.com
+  * app.a.com
 * logs
-  * kibana.alpha.com
+  * kibana.a.com
 * monitoring
-  * grafana.alpha.com
+  * grafana.a.com
