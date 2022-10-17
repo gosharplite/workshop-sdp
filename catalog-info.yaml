@@ -10,6 +10,7 @@ metadata:
     'sdp.today/qt': visible
     'sdp.today/hs': visible
     'sdp.today/ly': visible
+    'sdp.today/ai': visible
   tags:
     - core
 spec:
