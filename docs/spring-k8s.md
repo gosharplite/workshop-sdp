@@ -1,4 +1,6 @@
-# [Spring Cloud 和 Kubernetes](https://www.youtube.com/watch?v=QwXUjP8SQhY)
+# Spring Cloud 和 Kubernetes
+
+[YouTube](https://www.youtube.com/watch?v=QwXUjP8SQhY) (21:40)
 
 * K8s 是一個「容器管理系統」。
 
