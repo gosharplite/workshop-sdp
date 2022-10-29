@@ -8,5 +8,5 @@
   * [安裝 Node.js](https://backstage.io/docs/getting-started/#prerequisites)  
   * 在 local 的 repo 執行 npx 指令來看文件。  
     ```
-    npx @techdocs/cli serve:mkdocs
+    npx @techdocs/cli serve:mkdocs --no-docker
     ```
