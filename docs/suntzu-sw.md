@@ -3,7 +3,7 @@
 * 始計第一
   * Clarify goal
 * 作戰第二
-  * Resource analysis
+  * Analyze resources
 * 謀攻第三
   * Compare methods
 * 軍形第四
