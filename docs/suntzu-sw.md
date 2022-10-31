@@ -1,4 +1,4 @@
-# suntzu-sw
+# 兵法聯想
 
 * 始計第一
   * Clarify goal
