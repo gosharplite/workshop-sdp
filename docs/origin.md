@@ -30,5 +30,7 @@
 >  
 > It’s about knowing what is on your mind.  
 
+無常、放下
+
 ## 一以貫之
 從根源看事物，若不尋找根源，容易迷失在表象
