@@ -9,6 +9,3 @@
 
 ## Ingress
 * [Kubernetes Ingress and Services troubleshooting](https://medium.com/@tina168wong/kubernetes-ingress-and-services-troubleshooting-e2bb01007175)
-
-## Golang
-* [ko](https://github.com/ko-build/ko) is a simple, fast container image builder for Go applications.
