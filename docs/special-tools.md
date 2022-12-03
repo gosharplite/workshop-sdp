@@ -9,3 +9,6 @@
 
 ## Ingress
 * [Kubernetes Ingress and Services troubleshooting](https://medium.com/@tina168wong/kubernetes-ingress-and-services-troubleshooting-e2bb01007175)
+
+## VPN
+* [tailscale](https://tailscale.com/) - A frustratingly simple VPN
