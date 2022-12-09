@@ -12,3 +12,7 @@
 
 ## VPN
 * [tailscale](https://tailscale.com/) - A frustratingly simple VPN
+
+## 前端性能優化
+* [浏览器performance工具介绍及内存问题表现与监控内存的几种方式](http://t.zoukankan.com/websiteblogs-p-14295619.html)
+* [前端性能优化——Performance的使用攻略](https://www.cnblogs.com/mushanya/p/16827522.html)
