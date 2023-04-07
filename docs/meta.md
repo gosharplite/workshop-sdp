@@ -38,5 +38,6 @@
   * Autonomy
   * Mastery
   * Purpose
+    * Advance the state of the art
 
 * [Task Concepts](phoenix-project.md)
