@@ -30,6 +30,11 @@
   * Customer satisfaction
   * Cash flow
 
+* Motivation
+  * Autonomy
+  * Mastery
+  * Purpose
+
 - 員工投入度
   
   ![](./media/meta/UQXBQbQ.png)
