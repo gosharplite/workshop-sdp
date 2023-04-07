@@ -30,13 +30,13 @@
   * Customer satisfaction
   * Cash flow
 
+- 員工投入度
+  
+  ![](./media/meta/UQXBQbQ.png)
+
 * Motivation
   * Autonomy
   * Mastery
   * Purpose
-
-- 員工投入度
-  
-  ![](./media/meta/UQXBQbQ.png)
 
 * [Task Concepts](phoenix-project.md)
