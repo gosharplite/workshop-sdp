@@ -34,7 +34,7 @@
   
   ![](./media/meta/UQXBQbQ.png)
 
-* Motivation
+* [Motivation](https://www.danpink.com/books/drive/)
   * Autonomy
   * Mastery
   * Purpose
