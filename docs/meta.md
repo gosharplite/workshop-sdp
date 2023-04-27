@@ -41,3 +41,5 @@
     * Advance the state of the art
 
 * [Task Concepts](phoenix-project.md)
+
+* [兵法聯想](./suntzu-sw.md)

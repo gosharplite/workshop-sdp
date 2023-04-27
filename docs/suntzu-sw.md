@@ -1,5 +1,7 @@
 # 兵法聯想
 
+[孫子兵法](./suntzu.md)
+
 ## 始計第一
 * Clarify goal
 
