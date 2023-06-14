@@ -30,8 +30,8 @@
    * Build and environment
 
 * Metrics that really matter
-  * Customer satisfaction
   * Employee engagement
+  * Customer satisfaction
   * Cash flow
 
 ![](./media/phoenix-project/phoenix.jpg) ![](./media/phoenix-project/unicorn.jpg)
