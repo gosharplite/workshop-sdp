@@ -8,6 +8,7 @@
 
 * [kubie](https://github.com/sbstp/kubie) + [fzf](https://github.com/junegunn/fzf) + [tmux](https://github.com/tmux/tmux/wiki/Installing)
 * [go](https://golang.org/)
+* [特殊工具](special-tools.md)
 
 ## .zshrc
 ```
