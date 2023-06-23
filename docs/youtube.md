@@ -19,7 +19,7 @@
 14. [組織變動](https://www.youtube.com/watch?v=qCi6xuv3rYE) (19:08)
 15. [增加勝率](https://www.youtube.com/watch?v=v0joQ7uMEZM) (23:30)  
     * [Meta](meta.md)   
-    * [DORA](https://gitlab.com/sdp-today-support/workshop/-/raw/main/docs/media/youtube/DORA.png)
+    * [DORA](https://gitlab.com/sdp-today-support/workshop/-/raw/main/docs/media/youtube/DORA.png)   
     * [IPO](ipo.md) <br>---
 
 16. [K8s 紀錄片](https://www.youtube.com/watch?v=BE77h7dmoQU) - part 1~2
