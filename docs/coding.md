@@ -18,10 +18,10 @@
 
 Links:
 
-- [雲原生核心的精髓](https://www.youtube.com/watch?v=Ml24NE2ENV8)
-- [workshop](https://gitlab.com/sdp-today-support/workshop)
-- [backstage](https://backstage.io/)
-- [tekton](https://tekton.dev/)
-- [srs](https://github.com/ossrs)
-- [swaggest](https://github.com/swaggest/rest)
-- [Next.js](https://beta.nextjs.org/docs/getting-started)
+1. [雲原生核心的精髓](https://www.youtube.com/watch?v=Ml24NE2ENV8)
+2. [workshop](https://gitlab.com/sdp-today-support/workshop)
+3. [backstage](https://backstage.io/)
+4. [tekton](https://tekton.dev/)
+5. [srs](https://github.com/ossrs)
+6. [swaggest](https://github.com/swaggest/rest)
+7. [Next.js](https://beta.nextjs.org/docs/getting-started)
