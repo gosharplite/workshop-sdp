@@ -23,5 +23,3 @@
     * [IPO](ipo.md) <br>---
 
 16. [K8s 紀錄片](https://www.youtube.com/watch?v=BE77h7dmoQU) - part 1~2
-
-[![](./media/youtube/suntzu.png)](./suntzu.md)
