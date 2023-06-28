@@ -3,13 +3,13 @@
 [孫子兵法](./suntzu.md)
 
 ## 始計第一
-* Clarify goal
+* 確認目標 (Clarify goal)
 
 ## 作戰第二
-* Analyze resources
+* 分析資源 (Analyze resources)
 
 ## 謀攻第三
-* Compare methods
+* 比較方法 (Compare methods)
 
 ## 軍形第四
 * Situation
