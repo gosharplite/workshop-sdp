@@ -7,6 +7,13 @@
   - Principles
     - Integrity, honesty, decency
 
+* [Culture](https://www.stacklok.com/post/stacklok-culture) - [Craig McLuckie](https://www.linkedin.com/in/craigmcluckie/)
+  - We stand together
+  - We are moved by our work
+  - We are humble but relentless
+  - We find truth in data
+  - We stand vigilant
+
 * [Mystery of Scaling](https://hackmd.io/IVWffHI_TR61SlIlyJ-9xg) - [Ben Horowitz](https://en.wikipedia.org/wiki/Ben_Horowitz)
   * Challenge
     * Communication
