@@ -30,7 +30,18 @@
 >  
 > It’s about knowing what is on your mind.  
 
+* 原始情感
+  1. 尋求 SEEKING
+  2. 憤怒 ANGER
+  3. 恐懼 FEAR
+  4. 慾望 LUST
+  5. 關懷 CARE
+  6. 悲傷 SADNESS、驚慌 PANIC
+  7. 遊戲 PLAY
+
+```
 接納、無常、放下、避
+```
 
 ## 一以貫之
 從根源看事物，若不尋找根源，容易迷失在表象
