@@ -30,6 +30,9 @@
 >  
 > It’s about knowing what is on your mind.  
 
+> 接納、無常、放下  
+> 用心若鏡
+
 * 原始情感
   * 尋求 SEEKING
   * 憤怒 ANGER
@@ -38,9 +41,6 @@
   * 關懷 CARE
   * 悲傷 SADNESS、驚慌 PANIC
   * 遊戲 PLAY
-
-> 接納、無常、放下  
-> 用心若鏡
 
 ## 一以貫之
 從根源看事物，若不尋找根源，容易迷失在表象
