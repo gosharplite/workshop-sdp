@@ -19,7 +19,7 @@
     * Organizational design
     * Process
 
-- [Accountability vs. Creativity](https://hackmd.io/TKrvByzhQai-U5wQqVArqg) - [Ben Horowitz](https://en.wikipedia.org/wiki/Ben_Horowitz)
+* [Accountability vs. Creativity](https://hackmd.io/TKrvByzhQai-U5wQqVArqg) - [Ben Horowitz](https://en.wikipedia.org/wiki/Ben_Horowitz)
   * Accountability for effort
   * Accountability for promises
   * Accountability for results
