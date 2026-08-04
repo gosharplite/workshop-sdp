@@ -1,0 +1,365 @@
+# yaml-language-server: $schema=https://modelith.sh/schema/domain-model/v1.json
+kind: DomainModel
+version: v1
+title: Meta — Team Culture & Management Frameworks
+description: >
+  The curated vocabulary of the workshop's meta page: the culture, principles,
+  scaling challenges and solutions, accountability, metrics, and motivation
+  frameworks drawn from external thinkers (Cantrill, McLuckie, Horowitz,
+  Welch, Pink), plus pointers into the workshop's own docs. Every concept
+  traces to a Reference.
+
+glossary:
+  Curator: >
+    The maintainer who selects, annotates, and links the references on the
+    meta page — in practice the workshop owner on the SRE team.
+
+enums:
+  ReferenceKind:
+    description: The kind of source a Reference points to.
+    values:
+      - name: article
+        definition: >
+          An external web article or post — e.g. Oxide's principles page,
+          Stacklok's culture post, Horowitz's hackmd notes, Welch's LinkedIn
+          pulse.
+      - name: book
+        definition: A published book — e.g. Dan Pink's Drive.
+      - name: internal-doc
+        definition: >
+          A page in the workshop's own docs — e.g. phoenix-project (task
+          concepts), suntzu-sw (兵法聯想), origin (根源).
+
+  PrincipleKind:
+    description: The three principles from Oxide's principles page.
+    values:
+      - name: integrity
+        definition: 正直 — do the right thing.
+      - name: honesty
+        definition: 誠實 — tell the truth.
+      - name: decency
+        definition: 體面 — treat people well.
+
+  ChallengeKind:
+    description: The three scaling challenges from Horowitz's Mystery of Scaling.
+    values:
+      - name: communication
+        definition: Keeping everyone informed as the organization grows.
+      - name: common-knowledge
+        definition: Shared understanding of what everyone knows.
+      - name: decision-making
+        definition: Making timely decisions without all input.
+
+  SolutionKind:
+    description: The three organizational responses from Horowitz's Mystery of Scaling.
+    values:
+      - name: specialization
+        definition: Dividing work into narrower roles.
+      - name: organizational-design
+        definition: Structuring teams and reporting lines deliberately.
+      - name: process
+        definition: Codifying repeatable ways of working.
+
+  AccountabilityKind:
+    description: >
+      The three things people are held accountable for, per Horowitz's
+      Accountability vs Creativity.
+    values:
+      - name: effort
+        definition: Whether the person tried hard.
+      - name: promise
+        definition: Whether the person kept their commitments.
+      - name: result
+        definition: >
+          Whether the outcome was achieved; judged by the employee's
+          seniority, the task's difficulty, and whether the original risk
+          was the right one to take.
+
+  MetricKind:
+    description: The three vital signs from Jack Welch.
+    values:
+      - name: employee-engagement
+        definition: 員工投入度 — how invested employees are.
+      - name: customer-satisfaction
+        definition: How happy customers are.
+      - name: cash-flow
+        definition: The money flowing through the business.
+
+  MotivationDriverKind:
+    description: The three intrinsic drivers from Dan Pink's Drive.
+    values:
+      - name: autonomy
+        definition: The desire to direct our own lives.
+      - name: mastery
+        definition: The urge to get better at something that matters.
+      - name: purpose
+        definition: >
+          The yearning to do what we do in the service of something larger —
+          for this workshop, advancing the state of the art.
+
+entities:
+  Concept:
+    definition: >
+      A named idea curated on the meta page — the supertype of every
+      framework concept (culture, principle, challenge, solution,
+      accountability, metric, motivation driver). Each `Concept` has a
+      canonical name and traces to at least one `Reference`.
+    attributes:
+      - name: name
+        type: string
+        description: The canonical name of the concept.
+    invariants:
+      - id: concept-has-name
+        statement: "Every `Concept` has a canonical name."
+
+  Culture:
+    definition: >
+      The shared mission and values of an organization — anchored on the
+      meta page by Oxide's calling: computing is our shared passion, and our
+      calling is to advance the state of the art and bring it to the
+      broadest possible audience. A `Culture` is expressed through its
+      `Principle`s.
+    subtypeOf: Concept
+    relationships:
+      - entity: Principle
+        cardinality: 1:n
+        ownership: owned
+        note: The principles that express this culture.
+      - entity: MotivationDriver
+        cardinality: n:n
+        ownership: referenced
+        note: Purpose — advance the state of the art — echoes the culture's mission.
+    attributes:
+      - name: mission
+        type: string
+        description: The mission statement that defines the culture.
+    invariants:
+      - id: culture-mission-stated
+        statement: >
+          A `Culture` states its mission — advancing the state of the art
+          and bringing those advances to the broadest possible audience.
+
+  Principle:
+    definition: >
+      One of the three values from Oxide's principles page — integrity,
+      honesty, and decency. `Principle`s are part of the `Culture` they
+      express.
+    subtypeOf: Concept
+    attributes:
+      - name: kind
+        type: PrincipleKind
+        description: integrity, honesty, or decency.
+    invariants:
+      - id: principle-from-oxide-set
+        statement: "A `Principle` is one of integrity, honesty, or decency."
+
+  Challenge:
+    definition: >
+      One of the scaling obstacles from Horowitz's Mystery of Scaling —
+      communication, common knowledge, and decision making. As an
+      organization grows, each `Challenge` must be met by one or more
+      `Solution`s.
+    subtypeOf: Concept
+    relationships:
+      - entity: Solution
+        cardinality: n:n
+        ownership: referenced
+        role: solved-by
+        note: The organizational responses that address this challenge.
+    attributes:
+      - name: kind
+        type: ChallengeKind
+        description: communication, common-knowledge, or decision-making.
+    invariants:
+      - id: challenge-has-solution
+        statement: >
+          Every `Challenge` is addressed by at least one `Solution` —
+          specialization, organizational design, or process.
+
+  Solution:
+    definition: >
+      One of the organizational responses from Horowitz's Mystery of Scaling
+      — specialization, organizational design, and process. `Solution`s are
+      how the organization meets its scaling `Challenge`s.
+    subtypeOf: Concept
+    attributes:
+      - name: kind
+        type: SolutionKind
+        description: specialization, organizational-design, or process.
+    invariants:
+      - id: solution-addresses-challenge
+        statement: >
+          Every `Solution` addresses at least one `Challenge` — the response
+          exists because the challenge exists.
+
+  Accountability:
+    definition: >
+      The three things people are held accountable for, per Horowitz's
+      Accountability vs Creativity — effort, promises, and results. Results
+      are the senior form: judged by the employee's seniority, the task's
+      difficulty, and whether the original risk was the right one to take.
+    subtypeOf: Concept
+    attributes:
+      - name: kind
+        type: AccountabilityKind
+        description: effort, promise, or result.
+    invariants:
+      - id: results-accountability-triple
+        statement: >
+          `Accountability` for results is judged by three criteria — how
+          senior the employee is, how hard the task was, and whether the
+          original risk was the right one to take.
+
+  Metric:
+    definition: >
+      One of the three vital signs from Jack Welch — employee engagement,
+      customer satisfaction, and cash flow. These are the metrics that
+      really matter for taking a company's pulse.
+    subtypeOf: Concept
+    attributes:
+      - name: kind
+        type: MetricKind
+        description: employee-engagement, customer-satisfaction, or cash-flow.
+    invariants:
+      - id: metrics-three-vital-signs
+        statement: >
+          The three `Metric`s that matter are employee engagement, customer
+          satisfaction, and cash flow.
+
+  MotivationDriver:
+    definition: >
+      One of the three intrinsic drivers from Dan Pink's Drive — autonomy,
+      mastery, and purpose. Purpose — advancing the state of the art —
+      echoes the `Culture`'s mission on the meta page.
+    subtypeOf: Concept
+    attributes:
+      - name: kind
+        type: MotivationDriverKind
+        description: autonomy, mastery, or purpose.
+    invariants:
+      - id: purpose-echoes-mission
+        statement: >
+          The `MotivationDriver` purpose — advance the state of the art —
+          echoes the `Culture`'s mission.
+
+  Reference:
+    definition: >
+      A source curated on the meta page — an external article, a book, or a
+      pointer into the workshop's own docs. External `Reference`s document
+      the `Concept`s above; internal-doc references are navigational links
+      to other pages (phoenix-project, suntzu-sw, origin).
+    relationships:
+      - entity: Concept
+        cardinality: n:n
+        ownership: referenced
+        role: documents
+        note: The concepts this reference documents or links onward to.
+    attributes:
+      - name: title
+        type: string
+        description: Title of the source (e.g. Mystery of Scaling).
+      - name: author
+        type: string
+        description: The thinker behind the source (e.g. Ben Horowitz).
+      - name: kind
+        type: ReferenceKind
+        description: article, book, or internal-doc.
+      - name: path
+        type: string
+        description: URL for external sources; docs path for internal-doc references.
+    invariants:
+      - id: reference-has-source
+        statement: "Every `Reference` names its author and source."
+      - id: reference-documents-concept
+        statement: >
+          A `Reference` of kind `article` or `book` documents at least one
+          `Concept` on this page; internal-doc references are navigational
+          pointers.
+    actions:
+      - name: curate
+        actor: Curator
+        preserves: [reference-has-source, reference-documents-concept]
+        description: Add or annotate a `Reference` on the meta page.
+
+invariants:
+  - id: concepts-trace-to-references
+    statement: >
+      Every `Concept` on the meta page traces to at least one `Reference` —
+      nothing is asserted without a source.
+
+scenarios:
+  - name: "A culture with principles and purpose"
+    description: >
+      The meta page opens with Oxide's mission: a Culture defined by its
+      calling, expressed through three Principles, with purpose echoing the
+      mission as a motivation driver.
+    actors: [Culture, Principle, MotivationDriver]
+    steps:
+      - "The `Culture` states its mission: computing is our shared passion; advance the state of the art and bring it to the broadest audience."
+      - "The `Culture` expresses itself through three `Principle`s: integrity, honesty, and decency."
+      - "The `MotivationDriver` purpose — advance the state of the art — echoes the `Culture`'s mission."
+      - "Each `Principle` and `MotivationDriver` carries its canonical `Concept` name."
+    invariants_touched:
+      - culture-mission-stated
+      - principle-from-oxide-set
+      - purpose-echoes-mission
+      - concept-has-name
+
+  - name: "Scaling challenges are met by solutions"
+    description: >
+      Horowitz's Mystery of Scaling: as the organization grows, its
+      challenges — communication, common knowledge, decision making — are
+      met by the solutions of specialization, organizational design, and
+      process.
+    actors: [Challenge, Solution]
+    steps:
+      - "The `Challenge`s of scaling are communication, common knowledge, and decision making."
+      - "The `Solution`s are specialization, organizational design, and process."
+      - "Every `Challenge` is addressed by at least one `Solution`."
+      - "Every `Solution` exists because a `Challenge` exists."
+    invariants_touched:
+      - challenge-has-solution
+      - solution-addresses-challenge
+
+  - name: "Accountability for effort, promises, and results"
+    description: >
+      Horowitz's Accountability vs Creativity: people are held accountable
+      for effort, promises, and results — with results judged by the senior
+      triple of seniority, difficulty, and risk.
+    actors: [Accountability]
+    steps:
+      - "People are held accountable for effort — did they try hard? This is `Accountability` for effort."
+      - "People are held accountable for promises — did they keep their commitments? This is `Accountability` for promises."
+      - "People are held accountable for results — judged by how senior the employee is, how hard the task was, and whether the original risk was the right one to take. This is `Accountability` for results."
+    invariants_touched:
+      - results-accountability-triple
+
+  - name: "The three vital-sign metrics"
+    description: >
+      Jack Welch's pulse: the metrics that really matter are employee
+      engagement, customer satisfaction, and cash flow — echoed again in the
+      phoenix-project task-concepts page.
+    actors: [Metric]
+    steps:
+      - "The `Metric`s that matter are employee engagement, customer satisfaction, and cash flow."
+      - "Employee engagement (員工投入度) is the first vital sign."
+      - "The phoenix-project page repeats the same three `Metric`s under its 'All' section."
+    invariants_touched:
+      - metrics-three-vital-signs
+
+  - name: "Every concept traces to a reference"
+    description: >
+      The Curator maintains the meta page: each article or book documents the
+      concepts above, and internal-doc references point onward to the
+      workshop's own pages.
+    actors: [Curator, Reference, Concept]
+    steps:
+      - "The `Curator` adds a `Reference` for each source on the meta page — Oxide, Stacklok, Mystery of Scaling, Accountability vs Creativity, Metrics, and Drive."
+      - "Each `Reference` of kind article or book documents at least one `Concept`."
+      - "Every `Reference` names its author and source."
+      - "Internal-doc `Reference`s point onward: phoenix-project (task concepts), suntzu-sw (兵法聯想), origin (根源)."
+      - "Every `Concept` on the page traces to at least one `Reference`."
+    invariants_touched:
+      - reference-has-source
+      - reference-documents-concept
+      - concepts-trace-to-references
